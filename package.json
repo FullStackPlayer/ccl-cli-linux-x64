@@ -1,0 +1,38 @@
+{
+  "name": "ccl-cli-linux-x64",
+  "version": "0.9.8",
+  "description": "ccl-cli package for linux-x64 architecture",
+  "main": "index.js",
+  "bin": {
+    "ccl-linux-x64": "./bin/ccl-linux-x64.js"
+  },
+  "scripts": {
+    "postinstall": "node postinstall.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "files": [
+    "bin/ccl-linux-x64.js",
+    "zip/",
+    "postinstall.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "ccl",
+    "cli",
+    "linux",
+    "x64"
+  ],
+  "author": "",
+  "license": "MIT",
+  "os": [
+    "linux"
+  ],
+  "cpu": [
+    "x64"
+  ],
+  "preferGlobal": true,
+  "dependencies": {
+    "adm-zip": "^0.5.9"
+  }
+}
